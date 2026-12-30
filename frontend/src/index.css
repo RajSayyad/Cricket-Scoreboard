@@ -1,0 +1,43 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #0b1220;
+  --panel: #121b2e;
+  --panel-2: #17233b;
+  --border: #233049;
+  --text: #e7ecf6;
+  --muted: #90a0bf;
+  --accent: #28c76f;
+  --accent-2: #3b9eff;
+  --danger: #ff5a6a;
+  --warn: #f4b740;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+input,
+select {
+  font-family: inherit;
+}
